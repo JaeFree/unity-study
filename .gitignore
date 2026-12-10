@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.csproj
+*.sln
+*.user
+*.suo
+unity-study/
